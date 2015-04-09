@@ -8,7 +8,10 @@ ALTER TABLE  `ci_sessions` ADD  `HTTP_X_CLIENT_IP` VARCHAR( 15 ) NULL AFTER  `HT
 
 ALTER TABLE  `ci_sessions` CHANGE  `user_agent`  `user_agent` VARCHAR( 255 ) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL;
 
+====================================================================================================
+
 /* 09APR2015 */
+
 CREATE TABLE  `hash_test` (
  `hash_key` VARCHAR( 32 ) NOT NULL ,
  `md5_var` TEXT NOT NULL ,
