@@ -20,3 +20,9 @@ CREATE TABLE  `hash_test` (
  `sha512_var` TEXT NOT NULL ,
 INDEX (  `hash_key` )
 ) ENGINE = INNODB;
+
+====================================================================================================
+
+/* 13APR2015 */
+
+ALTER TABLE  `hash_test` ADD  `hash_id` INT( 7 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST ;
