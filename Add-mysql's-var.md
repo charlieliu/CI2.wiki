@@ -1,4 +1,4 @@
-ADD ci_sessions varchar
+Edit ci_sessions varchar
 
 ALTER TABLE  `ci_sessions` ADD  `HTTP_CLIENT_IP` VARCHAR( 15 ) NULL , ADD  `HTTP_X_FORWARDED_FOR` VARCHAR( 15 ) NULL , ADD  `REMOTE_ADDR` VARCHAR( 15 ) NULL ;
 
@@ -19,7 +19,7 @@ CREATE TABLE  `hash_test` (
  `sha256_var` TEXT NOT NULL ,
  `sha512_var` TEXT NOT NULL ,
 INDEX (  `hash_key` )
-) ENGINE = INNODB;
+) ;
 
 ====================================================================================================
 
@@ -38,4 +38,4 @@ CREATE TABLE  `user_agent` (
  `agent_system` VARCHAR( 10 ) NULL ,
  `agent_version` VARCHAR( 24 ) NULL ,
 PRIMARY KEY (  `UA_id` )
-) ENGINE = INNODB;
+) ;
