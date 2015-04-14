@@ -21,7 +21,7 @@ CREATE TABLE `ci_sessions` (
   `REMOTE_ADDR` varchar(15) CHARACTER SET utf8 COLLATE utf8_unicode_ci DEFAULT NULL,
   PRIMARY KEY (`session_id`),
   KEY `last_activity_idx` (`last_activity`)
-) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+) DEFAULT CHARSET=utf8;
 
 -- 
 -- 資料表格式： `session_logs`
@@ -38,7 +38,7 @@ CREATE TABLE `session_logs` (
   `HTTP_X_FORWARDED_FOR` varchar(15) DEFAULT NULL,
   `REMOTE_ADDR` varchar(15) DEFAULT NULL,
   PRIMARY KEY (`SESSION_ID`)
-) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+) DEFAULT CHARSET=utf8;
 
 -- 
 -- 資料表格式： `user`
@@ -55,7 +55,7 @@ CREATE TABLE `user` (
   `auth_type` tinyint(4) NOT NULL,
   `addr` varchar(255) NOT NULL,
   PRIMARY KEY  (`uid`)
-) ENGINE=MyISAM  DEFAULT CHARSET=utf8 AUTO_INCREMENT=2 ;
+) DEFAULT CHARSET=utf8 AUTO_INCREMENT=2 ;
 
 -- 
 -- 資料表格式： `hash_test`
@@ -70,7 +70,7 @@ CREATE TABLE `hash_test` (
   `sha512_var` text NOT NULL,
   PRIMARY KEY (`hash_id`),
   KEY `hash_key` (`hash_key`)
-) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=993 ;
+) DEFAULT CHARSET=utf8 AUTO_INCREMENT=993 ;
 
 -- 
 -- 資料表格式： `user_agent`
@@ -83,4 +83,4 @@ CREATE TABLE `user_agent` (
   `agent_system` varchar(10) DEFAULT NULL,
   `agent_version` varchar(24) DEFAULT NULL,
   PRIMARY KEY (`UA_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+) DEFAULT CHARSET=utf8;
