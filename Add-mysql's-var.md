@@ -26,3 +26,16 @@ INDEX (  `hash_key` )
 /* 13APR2015 */
 
 ALTER TABLE  `hash_test` ADD  `hash_id` INT( 7 ) NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST ;
+
+====================================================================================================
+
+/* 14APR2015 */
+
+CREATE TABLE  `user_agent` (
+ `UA_id` VARCHAR( 255 ) NOT NULL ,
+ `agent_name` VARCHAR( 10 ) NULL ,
+ `agent_type` VARCHAR( 8 ) NULL ,
+ `agent_system` VARCHAR( 10 ) NULL ,
+ `agent_version` VARCHAR( 24 ) NULL ,
+PRIMARY KEY (  `UA_id` )
+) ENGINE = INNODB;
