@@ -21,7 +21,7 @@ CREATE TABLE `ci_sessions` (
   `REMOTE_ADDR` varchar(15) CHARACTER SET utf8 COLLATE utf8_unicode_ci DEFAULT NULL,
   PRIMARY KEY (`session_id`),
   KEY `last_activity_idx` (`last_activity`)
-) DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 -- 
 -- 資料表格式： `session_logs`
