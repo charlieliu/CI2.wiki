@@ -147,3 +147,5 @@ CREATE TABLE `xhprof_log` (
 `remark_str` VARCHAR( 15 ) NOT NULL ,
 PRIMARY KEY ( `run_id` )
 ) ENGINE = innodb;
+
+DROP TABLE `session_logs`;
