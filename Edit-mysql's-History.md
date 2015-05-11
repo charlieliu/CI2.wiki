@@ -149,3 +149,5 @@ PRIMARY KEY ( `run_id` )
 ) ENGINE = innodb;
 
 DROP TABLE `session_logs`;
+
+ALTER TABLE `xhprof_log` ADD `inst_tome` TIMESTAMP NOT NULL ;
