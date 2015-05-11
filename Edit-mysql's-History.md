@@ -84,6 +84,7 @@ CREATE TABLE `xhprof_log` (
   `run_id` varchar(15) NOT NULL,
   `set_name` varchar(15) NOT NULL,
   `remark_str` varchar(15) NOT NULL,
+  `datetime` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`run_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
@@ -149,5 +150,3 @@ PRIMARY KEY ( `run_id` )
 ) ENGINE = innodb;
 
 DROP TABLE `session_logs`;
-
-ALTER TABLE `xhprof_log` ADD `inst_tome` TIMESTAMP NOT NULL ;
