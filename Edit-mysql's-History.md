@@ -44,4 +44,15 @@ PRIMARY KEY (  `UA_id` )
 
 /* 21APR2015 */
 
-ALTER TABLE  `user_agent` CHANGE  `agent_name`  `agent_name` VARCHAR( 20 ) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL
+ALTER TABLE  `user_agent` CHANGE  `agent_name`  `agent_name` VARCHAR( 20 ) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL;
+
+====================================================================================================
+
+/* 11MAY2015 */
+
+CREATE TABLE `xhprof_log` (
+`run_id` VARCHAR( 15 ) NOT NULL ,
+`set_name` VARCHAR( 15 ) NOT NULL ,
+`remark_str` VARCHAR( 15 ) NOT NULL ,
+PRIMARY KEY ( `run_id` )
+) ENGINE = innodb;
