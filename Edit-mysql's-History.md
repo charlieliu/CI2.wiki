@@ -23,39 +23,7 @@ CREATE TABLE `ci_sessions` (
   KEY `last_activity_idx` (`last_activity`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
--- 
--- 資料表格式： `session_logs`
--- 
-
-CREATE TABLE `session_logs` (
-  `SESSION_ID` varchar(40) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  `IP_ADDRESS` varchar(45) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  `USER_AGENT` varchar(120) NOT NULL,
-  `ADDTIME` int(10) DEFAULT NULL,
-  `UPDATETIME` int(10) DEFAULT NULL,
-  `IS_ALIVE` tinyint(4) NOT NULL DEFAULT '0',
-  `HTTP_CLIENT_IP` varchar(15) DEFAULT NULL,
-  `HTTP_X_FORWARDED_FOR` varchar(15) DEFAULT NULL,
-  `REMOTE_ADDR` varchar(15) DEFAULT NULL,
-  PRIMARY KEY (`SESSION_ID`)
-) DEFAULT CHARSET=utf8;
-
--- 
--- 資料表格式： `user`
--- 
-
-CREATE TABLE `user` (
-  `uid` int(10) NOT NULL auto_increment,
-  `username` varchar(20) NOT NULL,
-  `salt` varchar(20) NOT NULL,
-  `password` varchar(20) NOT NULL,
-  `email` varchar(255) NOT NULL,
-  `add_date` int(10) NOT NULL,
-  `login_date` int(10) default NULL,
-  `auth_type` tinyint(4) NOT NULL,
-  `addr` varchar(255) NOT NULL,
-  PRIMARY KEY  (`uid`)
-) DEFAULT CHARSET=utf8 AUTO_INCREMENT=2 ;
+-- --------------------------------------------------------
 
 -- 
 -- 資料表格式： `hash_test`
@@ -70,7 +38,28 @@ CREATE TABLE `hash_test` (
   `sha512_var` text NOT NULL,
   PRIMARY KEY (`hash_id`),
   KEY `hash_key` (`hash_key`)
-) DEFAULT CHARSET=utf8 AUTO_INCREMENT=993 ;
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+
+---- --------------------------------------------------------
+
+-- 
+-- 資料表格式： `user`
+-- 
+
+CREATE TABLE `user` (
+  `uid` int(10) NOT NULL AUTO_INCREMENT,
+  `username` varchar(20) NOT NULL,
+  `salt` varchar(20) NOT NULL,
+  `password` varchar(20) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `add_date` int(10) NOT NULL,
+  `login_date` int(10) DEFAULT NULL,
+  `auth_type` tinyint(4) NOT NULL,
+  `addr` varchar(255) NOT NULL,
+  PRIMARY KEY (`uid`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
 
 -- 
 -- 資料表格式： `user_agent`
@@ -78,12 +67,25 @@ CREATE TABLE `hash_test` (
 
 CREATE TABLE `user_agent` (
   `UA_id` varchar(255) NOT NULL,
-  `agent_name` varchar(10) DEFAULT NULL,
+  `agent_name` varchar(20) DEFAULT NULL,
   `agent_type` varchar(8) DEFAULT NULL,
   `agent_system` varchar(10) DEFAULT NULL,
   `agent_version` varchar(24) DEFAULT NULL,
   PRIMARY KEY (`UA_id`)
-) DEFAULT CHARSET=utf8;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+-- --------------------------------------------------------
+
+-- 
+-- 資料表格式： `xhprof_log`
+-- 
+
+CREATE TABLE `xhprof_log` (
+  `run_id` varchar(15) NOT NULL,
+  `set_name` varchar(15) NOT NULL,
+  `remark_str` varchar(15) NOT NULL,
+  PRIMARY KEY (`run_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 ====================================================================================================
 
