@@ -95,14 +95,13 @@ CREATE TABLE `xhprof_log` (
 -- 
 
 CREATE TABLE `rainbowtable` (
-  `pwd_id` int(11) NOT NULL AUTO_INCREMENT,
-  `pwd` text CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  `md5_var` text CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  `sha1_var` text CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  `sha256_var` text CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  `sha512_var` text CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
-  PRIMARY KEY (`pwd_id`)
-) ENGINE=InnoDB  DEFAULT CHARSET=utf8;
+  `pwd` varchar(15) COLLATE utf8_unicode_ci NOT NULL,
+  `md5_var` text COLLATE utf8_unicode_ci NOT NULL,
+  `sha1_var` text COLLATE utf8_unicode_ci NOT NULL,
+  `sha256_var` text COLLATE utf8_unicode_ci NOT NULL,
+  `sha512_var` text COLLATE utf8_unicode_ci NOT NULL,
+  PRIMARY KEY (`pwd`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
 -- 
 
