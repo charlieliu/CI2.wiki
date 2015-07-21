@@ -1,8 +1,8 @@
 一、指令
-    *更新 #sudo apt-get update
-    *升級 #sudo apt-get upgrade
-    *自動刪除 #sudo apt-get autoremove
-    *自動清除 #sudo apt-get autoclean
+    更新 #sudo apt-get update
+    升級 #sudo apt-get upgrade
+    自動刪除 #sudo apt-get autoremove
+    自動清除 #sudo apt-get autoclean
 
 二、慣用輸入法
     gcin #sudo apt-get install gcin
