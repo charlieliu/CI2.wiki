@@ -1,5 +1,5 @@
 一、指令
-    更新 #sudo apt-get update
+    更新 #sudo apt-get update\n
     升級 #sudo apt-get upgrade
     自動刪除 #sudo apt-get autoremove
     自動清除 #sudo apt-get autoclean
